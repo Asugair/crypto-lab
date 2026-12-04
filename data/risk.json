@@ -1,70 +1,70 @@
 {
-  "checked_at": "2026-12-04T08:22:06Z",
+  "checked_at": "2026-12-04T17:57:01Z",
   "reviews": [
     {
-      "pair": "FSD / SOL",
-      "token_address": "AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d",
-      "pool_address": "58oYLkJhepSTxzc5b52WLnxQaQ95EDYTvkjypoq4MQYx",
-      "source_url": "https://www.geckoterminal.com/solana/pools/58oYLkJhepSTxzc5b52WLnxQaQ95EDYTvkjypoq4MQYx",
-      "checked_at": "2026-12-04T08:21:18Z",
+      "pair": "Counterpar / SOL",
+      "token_address": "DfdDTNPmA64VBBgPu8WuEUzT7GZvmjxyUppbDCa5LmVE",
+      "pool_address": "G1FtxdG6HcAQmz3Er2syLx7NAKZkcJuU8Pc4RWZrBnK1",
+      "source_url": "https://www.geckoterminal.com/solana/pools/G1FtxdG6HcAQmz3Er2syLx7NAKZkcJuU8Pc4RWZrBnK1",
+      "checked_at": "2026-12-04T17:56:14Z",
       "rpc": "solana-rpc.publicnode.com",
       "mint": {
         "program": "spl_token",
         "mint_authority": null,
         "freeze_authority": null,
-        "supply_raw": 1000000000000000,
+        "supply_raw": 999999987489255,
         "decimals": 6,
         "extensions": [],
         "extension_details": {}
       },
       "holders": null,
       "holders_geckoterminal": {
-        "count": 2035,
-        "top10_incl_pools_pct": "86.2916",
-        "last_updated": "2026-12-04T08:18:32Z",
-        "fetched_at": "2026-12-04T08:21:18Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d/info",
+        "count": null,
+        "top10_incl_pools_pct": null,
+        "last_updated": "2026-12-04T17:52:25Z",
+        "fetched_at": "2026-12-04T17:56:14Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DfdDTNPmA64VBBgPu8WuEUzT7GZvmjxyUppbDCa5LmVE/info",
         "label": "includes pools; not a gate"
       },
-      "sells_in_last_trades_page": 105,
-      "manual_holder_check_url": "https://solscan.io/token/AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d#holders",
+      "sells_in_last_trades_page": 150,
+      "manual_holder_check_url": "https://solscan.io/token/DfdDTNPmA64VBBgPu8WuEUzT7GZvmjxyUppbDCa5LmVE#holders",
       "verdict": "unverified",
       "reject_reasons": [],
       "missing_checks": [
         "holders"
       ],
       "check_errors": [
-        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Indexed requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
+        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 429 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32005,\"message\":\"Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
       ],
       "caveat": "Past sells do not prove we can sell now. Costs/slippage not included here; run cost.py."
     },
     {
-      "pair": "毒うさ / SOL",
-      "token_address": "2Mr85QtQ9VwK5tPGugwfNGN7PxVMM8NZwwZWBYzXLRH9",
-      "pool_address": "C4gAGQZ2Dsm55VZX6GZu3JLyQsMLPEhBsWMkEjstYvSa",
-      "source_url": "https://www.geckoterminal.com/solana/pools/C4gAGQZ2Dsm55VZX6GZu3JLyQsMLPEhBsWMkEjstYvSa",
-      "checked_at": "2026-12-04T08:21:37Z",
+      "pair": "ACR / SOL",
+      "token_address": "3cHV8ycpo5jYMMUF5S7Pq16DKCXd5etXC29YVbikUjFH",
+      "pool_address": "Benp4uHpQn9AiStcYkUvD5cwfEFm6Rufy9rsyzXm1PGg",
+      "source_url": "https://www.geckoterminal.com/solana/pools/Benp4uHpQn9AiStcYkUvD5cwfEFm6Rufy9rsyzXm1PGg",
+      "checked_at": "2026-12-04T17:56:43Z",
       "rpc": "solana-rpc.publicnode.com",
       "mint": {
         "program": "spl_token",
         "mint_authority": null,
         "freeze_authority": null,
-        "supply_raw": 1000000000000000,
+        "supply_raw": 999999959501772,
         "decimals": 6,
         "extensions": [],
         "extension_details": {}
       },
       "holders": null,
       "holders_geckoterminal": {
-        "count": 2032,
-        "top10_incl_pools_pct": "94.7134",
-        "last_updated": "2026-12-04T08:18:39Z",
-        "fetched_at": "2026-12-04T08:21:37Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2Mr85QtQ9VwK5tPGugwfNGN7PxVMM8NZwwZWBYzXLRH9/info",
+        "count": null,
+        "top10_incl_pools_pct": null,
+        "last_updated": "2026-12-04T17:56:18Z",
+        "fetched_at": "2026-12-04T17:56:43Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/3cHV8ycpo5jYMMUF5S7Pq16DKCXd5etXC29YVbikUjFH/info",
         "label": "includes pools; not a gate"
       },
-      "sells_in_last_trades_page": 142,
-      "manual_holder_check_url": "https://solscan.io/token/2Mr85QtQ9VwK5tPGugwfNGN7PxVMM8NZwwZWBYzXLRH9#holders",
+      "sells_in_last_trades_page": 131,
+      "manual_holder_check_url": "https://solscan.io/token/3cHV8ycpo5jYMMUF5S7Pq16DKCXd5etXC29YVbikUjFH#holders",
       "verdict": "unverified",
       "reject_reasons": [],
       "missing_checks": [
@@ -77,10 +77,10 @@
     },
     {
       "pair": "QRL / SOL",
-      "token_address": "38Lyk7gkhozu6PEiHg678WdcB6e2KLd57D96UpFfx439",
-      "pool_address": "4gikYmK8E4LtF4SDn2JFDvBSdbBdjeAbGSQQmDGwrs6P",
-      "source_url": "https://www.geckoterminal.com/solana/pools/4gikYmK8E4LtF4SDn2JFDvBSdbBdjeAbGSQQmDGwrs6P",
-      "checked_at": "2026-12-04T08:22:06Z",
+      "token_address": "Dg7vgLgKvtYcCbzkVZZxMKBqnusT9rzfdmrnQiFiTy6N",
+      "pool_address": "GadZkKZoDCEU9heuMY9mnxEBEWAmW2gqeDu5tA3Lb2Ng",
+      "source_url": "https://www.geckoterminal.com/solana/pools/GadZkKZoDCEU9heuMY9mnxEBEWAmW2gqeDu5tA3Lb2Ng",
+      "checked_at": "2026-12-04T17:57:01Z",
       "rpc": "solana-rpc.publicnode.com",
       "mint": {
         "program": "spl_token",
@@ -93,15 +93,15 @@
       },
       "holders": null,
       "holders_geckoterminal": {
-        "count": 2033,
-        "top10_incl_pools_pct": "94.2526",
-        "last_updated": "2026-12-04T08:20:02Z",
-        "fetched_at": "2026-12-04T08:22:06Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/38Lyk7gkhozu6PEiHg678WdcB6e2KLd57D96UpFfx439/info",
+        "count": null,
+        "top10_incl_pools_pct": null,
+        "last_updated": "2026-12-04T17:55:47Z",
+        "fetched_at": "2026-12-04T17:57:01Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Dg7vgLgKvtYcCbzkVZZxMKBqnusT9rzfdmrnQiFiTy6N/info",
         "label": "includes pools; not a gate"
       },
-      "sells_in_last_trades_page": 100,
-      "manual_holder_check_url": "https://solscan.io/token/38Lyk7gkhozu6PEiHg678WdcB6e2KLd57D96UpFfx439#holders",
+      "sells_in_last_trades_page": 103,
+      "manual_holder_check_url": "https://solscan.io/token/Dg7vgLgKvtYcCbzkVZZxMKBqnusT9rzfdmrnQiFiTy6N#holders",
       "verdict": "unverified",
       "reject_reasons": [],
       "missing_checks": [
