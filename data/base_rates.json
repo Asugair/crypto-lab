@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-05T14:17:07Z",
+  "fetched_at": "2026-12-12T20:39:44Z",
   "assets": {
     "BTC": {
       "source": "coinbase daily",
       "from": "2015-07-20",
-      "to": "2026-12-05",
+      "to": "2026-12-12",
       "years": [
         {
           "year": "2015",
@@ -74,15 +74,15 @@
         },
         {
           "year": "2026",
-          "ret_pct": -50.9,
-          "max_dd_pct": -55.7,
+          "ret_pct": -45.4,
+          "max_dd_pct": -55.6,
           "partial": true
         }
       ],
       "history_years": 11.4,
       "short_history": false,
-      "since_inception_ret_pct": 15254.3,
-      "cagr_pct": 55.6,
+      "since_inception_ret_pct": 16977.1,
+      "cagr_pct": 57.0,
       "worst_drawdown_pct": -83.8,
       "full_years": 10,
       "share_full_years_up_pct": 70
@@ -90,7 +90,7 @@
     "SPUS": {
       "source": "yahoo",
       "from": "2019-12-16",
-      "to": "2026-12-04",
+      "to": "2026-12-11",
       "years": [
         {
           "year": "2019",
@@ -136,15 +136,15 @@
         },
         {
           "year": "2026",
-          "ret_pct": 6.2,
+          "ret_pct": 2.3,
           "max_dd_pct": -15.1,
           "partial": true
         }
       ],
       "history_years": 7.0,
       "short_history": false,
-      "since_inception_ret_pct": 168.4,
-      "cagr_pct": 15.2,
+      "since_inception_ret_pct": 158.7,
+      "cagr_pct": 14.6,
       "worst_drawdown_pct": -29.5,
       "full_years": 6,
       "share_full_years_up_pct": 83
@@ -152,7 +152,7 @@
     "HLAL": {
       "source": "yahoo",
       "from": "2019-07-15",
-      "to": "2026-12-04",
+      "to": "2026-12-11",
       "years": [
         {
           "year": "2019",
@@ -198,15 +198,15 @@
         },
         {
           "year": "2026",
-          "ret_pct": 7.0,
+          "ret_pct": 3.5,
           "max_dd_pct": -17.1,
           "partial": true
         }
       ],
       "history_years": 7.4,
       "short_history": false,
-      "since_inception_ret_pct": 166.3,
-      "cagr_pct": 14.2,
+      "since_inception_ret_pct": 157.7,
+      "cagr_pct": 13.6,
       "worst_drawdown_pct": -31.7,
       "full_years": 6,
       "share_full_years_up_pct": 83
@@ -214,7 +214,7 @@
     "UMMA": {
       "source": "yahoo",
       "from": "2022-01-03",
-      "to": "2026-12-04",
+      "to": "2026-12-11",
       "years": [
         {
           "year": "2022",
@@ -242,15 +242,15 @@
         },
         {
           "year": "2026",
-          "ret_pct": 11.8,
+          "ret_pct": 7.6,
           "max_dd_pct": -23.1,
           "partial": true
         }
       ],
       "history_years": 4.9,
       "short_history": false,
-      "since_inception_ret_pct": 34.3,
-      "cagr_pct": 6.2,
+      "since_inception_ret_pct": 29.2,
+      "cagr_pct": 5.3,
       "worst_drawdown_pct": -34.8,
       "full_years": 3,
       "share_full_years_up_pct": 100
@@ -258,7 +258,7 @@
     "SPTE": {
       "source": "yahoo",
       "from": "2023-11-27",
-      "to": "2026-12-04",
+      "to": "2026-12-11",
       "years": [
         {
           "year": "2023",
@@ -280,15 +280,15 @@
         },
         {
           "year": "2026",
-          "ret_pct": 14.2,
+          "ret_pct": 9.8,
           "max_dd_pct": -27.7,
           "partial": true
         }
       ],
       "history_years": 3.0,
       "short_history": false,
-      "since_inception_ret_pct": 102.0,
-      "cagr_pct": 26.2,
+      "since_inception_ret_pct": 94.3,
+      "cagr_pct": 24.4,
       "worst_drawdown_pct": -27.7,
       "full_years": 2,
       "share_full_years_up_pct": 100
