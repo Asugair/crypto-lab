@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T23:29:35Z",
+  "fetched_at": "2026-12-17T11:37:21Z",
   "etfs": [
     {
       "symbol": "SPUS",
@@ -48,19 +48,19 @@
   ],
   "btc": {
     "source": "coinbase daily",
-    "last_date": "2026-12-16",
-    "price": 44058.0,
-    "ret_since_experiment_start_pct": -42.14,
-    "ret_7d_pct": -12.65,
-    "ret_30d_pct": -32.03,
-    "sma50": 62195.0,
-    "sma200": 69267.0,
-    "mayer_multiple": 0.64,
-    "rsi14": 27.4,
-    "vol30d_annualized_pct": 84.5,
-    "drawdown_from_300d_high_pct": -54.56,
+    "last_date": "2026-12-17",
+    "price": 45643.0,
+    "ret_since_experiment_start_pct": -40.06,
+    "ret_7d_pct": -2.65,
+    "ret_30d_pct": -29.64,
+    "sma50": 61481.0,
+    "sma200": 69127.0,
+    "mayer_multiple": 0.66,
+    "rsi14": 33.0,
+    "vol30d_annualized_pct": 86.1,
+    "drawdown_from_300d_high_pct": -52.92,
     "fear_greed": {
-      "value": 6,
+      "value": 8,
       "label": "Extreme Fear"
     }
   },
