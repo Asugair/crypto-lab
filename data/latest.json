@@ -1,112 +1,106 @@
 {
-  "cycle_at": "2026-12-17T11:35:53Z",
-  "discovery_status": "partial",
-  "scanned": 344,
-  "excluded": 333,
+  "cycle_at": "2026-12-17T18:22:08Z",
+  "discovery_status": "ok",
+  "scanned": 413,
+  "excluded": 399,
   "exclusion_summary": {
-    "too_young": 66,
-    "low_liquidity": 189,
-    "low_volume_h1": 223,
-    "low_txns_h1": 191,
-    "no_sells_seen_h1": 93,
-    "brand_impersonation": 15,
-    "too_old": 152
+    "too_young": 89,
+    "low_liquidity": 216,
+    "low_volume_h1": 248,
+    "low_txns_h1": 210,
+    "brand_impersonation": 14,
+    "no_sells_seen_h1": 108,
+    "too_old": 197
   },
-  "discovery_errors": [
-    {
-      "source": "trending_1h",
-      "page": 1,
-      "error": "HTTP 429"
-    }
-  ],
+  "discovery_errors": [],
   "stale_for_scalping_after_min": 60,
   "candidates": [
     {
-      "pair": "Christmas / SOL",
+      "pair": "Optimus / SOL",
       "verdict": "unverified",
       "reasons": [],
       "missing": [
         "holders"
       ],
       "cost_pct_est": 0.67,
-      "url": "https://www.geckoterminal.com/solana/pools/83onoSinhe2J6aYLg9oDnho6JxYhWrun3H3szdzT9Ai",
-      "token_address": "E3VYXidpajn6f7dYkXfsCDWwZPE8WpvwUZWShDaasUAR",
-      "pool_address": "83onoSinhe2J6aYLg9oDnho6JxYhWrun3H3szdzT9Ai",
+      "url": "https://www.geckoterminal.com/solana/pools/7DhR7iEQwxYQttPUpNw4wgLG27HTpJiYzUKMPYQ655mH",
+      "token_address": "GbnDqNVb1adHSLGdbyM4mWuQZQx8ggaeAi2Ms1kgzGLY",
+      "pool_address": "7DhR7iEQwxYQttPUpNw4wgLG27HTpJiYzUKMPYQ655mH",
       "dex": "PumpSwap",
-      "age_hours": 1.14,
-      "liquidity_usd": 115136,
-      "volume_h1_usd": 6065046,
-      "txns_h1": 13733,
-      "sells_h1": 4651,
-      "price_change_h1_pct": "24.778",
-      "fdv_usd": "68302.18558",
-      "found_via": "top_h24_volume",
-      "price_usd": 6.79187549592418e-05,
-      "same_symbol_other_mints": [],
-      "gt_holders_count": null,
-      "gt_top10_incl_pools_pct": null,
-      "check_errors": [
-        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Indexed requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
-      ],
-      "manual_holder_check_url": "https://solscan.io/token/E3VYXidpajn6f7dYkXfsCDWwZPE8WpvwUZWShDaasUAR#holders"
-    },
-    {
-      "pair": "Binu / SOL",
-      "verdict": "unverified",
-      "reasons": [],
-      "missing": [
-        "holders"
-      ],
-      "cost_pct_est": 0.89,
-      "url": "https://www.geckoterminal.com/solana/pools/5DpJksD8hX9sNm2EeTcmBBmvi8RW22yYxkMYP7D168Jf",
-      "token_address": "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump",
-      "pool_address": "5DpJksD8hX9sNm2EeTcmBBmvi8RW22yYxkMYP7D168Jf",
-      "dex": "PumpSwap",
-      "age_hours": 1.09,
-      "liquidity_usd": 16216,
-      "volume_h1_usd": 331485,
-      "txns_h1": 11458,
-      "sells_h1": 5026,
-      "price_change_h1_pct": "82.861",
-      "fdv_usd": "64735.12053",
-      "found_via": "trending_6h",
-      "price_usd": 6.50637352606504e-05,
+      "age_hours": 1.02,
+      "liquidity_usd": 120753,
+      "volume_h1_usd": 3330388,
+      "txns_h1": 8160,
+      "sells_h1": 3272,
+      "price_change_h1_pct": "63.775",
+      "fdv_usd": "76827.60499",
+      "found_via": "trending_1h",
+      "price_usd": 7.618483048585726e-05,
       "same_symbol_other_mints": [],
       "gt_holders_count": null,
       "gt_top10_incl_pools_pct": null,
       "check_errors": [
         "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 429 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32005,\"message\":\"Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
       ],
-      "manual_holder_check_url": "https://solscan.io/token/2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump#holders"
+      "manual_holder_check_url": "https://solscan.io/token/GbnDqNVb1adHSLGdbyM4mWuQZQx8ggaeAi2Ms1kgzGLY#holders"
     },
     {
-      "pair": "VAR / SOL",
+      "pair": "X Money / SOL",
       "verdict": "unverified",
       "reasons": [],
       "missing": [
         "holders"
       ],
-      "cost_pct_est": 0.75,
-      "url": "https://www.geckoterminal.com/solana/pools/23dRwuw1XnThAVWk6ip4fybgogB1w8epC6uS7CeQDzrq",
-      "token_address": "8tWjBRiGiEEB4Vgtg6RaB8eYX6ppwfh3Gup81mT9pump",
-      "pool_address": "23dRwuw1XnThAVWk6ip4fybgogB1w8epC6uS7CeQDzrq",
+      "cost_pct_est": 0.66,
+      "url": "https://www.geckoterminal.com/solana/pools/Boecfgqs8pVSy2pMCqhrN8XwuMez4QGrkckekfFVadLr",
+      "token_address": "BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD",
+      "pool_address": "Boecfgqs8pVSy2pMCqhrN8XwuMez4QGrkckekfFVadLr",
       "dex": "PumpSwap",
-      "age_hours": 2.81,
-      "liquidity_usd": 37454,
-      "volume_h1_usd": 329062,
-      "txns_h1": 13976,
-      "sells_h1": 7031,
-      "price_change_h1_pct": "14.145",
-      "fdv_usd": "39523.2893904396",
-      "found_via": "top_h24_tx",
-      "price_usd": 4.087045318989569e-05,
+      "age_hours": 3.97,
+      "liquidity_usd": 168342,
+      "volume_h1_usd": 1287781,
+      "txns_h1": 5045,
+      "sells_h1": 1158,
+      "price_change_h1_pct": "5.541",
+      "fdv_usd": "132471.174007501",
+      "found_via": "trending_1h",
+      "price_usd": 0.00013247110728641134,
       "same_symbol_other_mints": [],
-      "gt_holders_count": null,
-      "gt_top10_incl_pools_pct": null,
+      "gt_holders_count": 2924,
+      "gt_top10_incl_pools_pct": "85.0373",
       "check_errors": [
         "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 429 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32005,\"message\":\"Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
       ],
-      "manual_holder_check_url": "https://solscan.io/token/8tWjBRiGiEEB4Vgtg6RaB8eYX6ppwfh3Gup81mT9pump#holders"
+      "manual_holder_check_url": "https://solscan.io/token/BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD#holders"
+    },
+    {
+      "pair": "TENEO / SOL",
+      "verdict": "unverified",
+      "reasons": [],
+      "missing": [
+        "holders"
+      ],
+      "cost_pct_est": 0.7,
+      "url": "https://www.geckoterminal.com/solana/pools/7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT",
+      "token_address": "Geuu6gbdxjmjRMomfnAybs1TSQmUSZt9qeHoPi9gpump",
+      "pool_address": "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT",
+      "dex": "PumpSwap",
+      "age_hours": 9.67,
+      "liquidity_usd": 62916,
+      "volume_h1_usd": 489225,
+      "txns_h1": 13371,
+      "sells_h1": 7185,
+      "price_change_h1_pct": "8.15",
+      "fdv_usd": "82715.0877632693",
+      "found_via": "trending_1h",
+      "price_usd": 8.625479522977754e-05,
+      "same_symbol_other_mints": [],
+      "gt_holders_count": 4284,
+      "gt_top10_incl_pools_pct": "56.9676",
+      "check_errors": [
+        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 429 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32005,\"message\":\"Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
+      ],
+      "manual_holder_check_url": "https://solscan.io/token/Geuu6gbdxjmjRMomfnAybs1TSQmUSZt9qeHoPi9gpump#holders"
     }
   ]
 }
