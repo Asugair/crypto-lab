@@ -1,102 +1,33 @@
 {
-  "checked_at": "2026-12-21T21:42:19Z",
+  "checked_at": "2026-12-22T12:37:05Z",
   "reviews": [
     {
-      "pair": "P27 / SOL",
-      "token_address": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump",
-      "pool_address": "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD",
-      "source_url": "https://www.geckoterminal.com/solana/pools/2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD",
-      "checked_at": "2026-12-21T21:41:30Z",
+      "pair": "JENTRI / SOL",
+      "token_address": "5KThh4Q5XXnMYNddYiw2YwZ6CsPY9Zppz1QYuTx4zVs1",
+      "pool_address": "4B8EgsAgkTtZM5BzhTaDY3LTfpSgu7EBryRHLivM9tUd",
+      "source_url": "https://www.geckoterminal.com/solana/pools/4B8EgsAgkTtZM5BzhTaDY3LTfpSgu7EBryRHLivM9tUd",
+      "checked_at": "2026-12-22T12:36:18Z",
       "rpc": "solana-rpc.publicnode.com",
       "mint": {
-        "program": "token2022",
+        "program": "spl_token",
         "mint_authority": null,
         "freeze_authority": null,
-        "supply_raw": 999998780053267,
+        "supply_raw": 1000000000000000,
         "decimals": 6,
-        "extensions": [
-          "metadataPointer",
-          "tokenMetadata"
-        ],
-        "extension_details": {
-          "metadataPointer": {
-            "authority": null,
-            "metadataAddress": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump"
-          },
-          "tokenMetadata": {
-            "additionalMetadata": [],
-            "mint": "dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump",
-            "name": "PROJECT 2027",
-            "symbol": "P27",
-            "updateAuthority": null,
-            "uri": "https://ipfs.io/ipfs/QmXSXCVUeSJou254a3kuNhEU8pA7VvnVEQNNukCdd26gR1"
-          }
-        }
+        "extensions": [],
+        "extension_details": {}
       },
       "holders": null,
       "holders_geckoterminal": {
-        "count": 3628,
-        "top10_incl_pools_pct": "0.3523",
-        "last_updated": "2026-12-21T21:39:34Z",
-        "fetched_at": "2026-12-21T21:41:30Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump/info",
+        "count": 1001,
+        "top10_incl_pools_pct": "96.7511",
+        "last_updated": "2026-12-22T12:35:07Z",
+        "fetched_at": "2026-12-22T12:36:18Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5KThh4Q5XXnMYNddYiw2YwZ6CsPY9Zppz1QYuTx4zVs1/info",
         "label": "includes pools; not a gate"
       },
-      "sells_in_last_trades_page": 153,
-      "manual_holder_check_url": "https://solscan.io/token/dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump#holders",
-      "verdict": "unverified",
-      "reject_reasons": [],
-      "missing_checks": [
-        "holders"
-      ],
-      "check_errors": [
-        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Indexed requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
-      ],
-      "caveat": "Past sells do not prove we can sell now. Costs/slippage not included here; run cost.py."
-    },
-    {
-      "pair": "P27 / SOL",
-      "token_address": "G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump",
-      "pool_address": "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd",
-      "source_url": "https://www.geckoterminal.com/solana/pools/DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd",
-      "checked_at": "2026-12-21T21:41:49Z",
-      "rpc": "solana-rpc.publicnode.com",
-      "mint": {
-        "program": "token2022",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 999997840021600,
-        "decimals": 6,
-        "extensions": [
-          "metadataPointer",
-          "tokenMetadata"
-        ],
-        "extension_details": {
-          "metadataPointer": {
-            "authority": null,
-            "metadataAddress": "G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump"
-          },
-          "tokenMetadata": {
-            "additionalMetadata": [],
-            "mint": "G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump",
-            "name": "PROJECT 2027",
-            "symbol": "P27",
-            "updateAuthority": null,
-            "uri": "https://ipfs.io/ipfs/Qma9Sstf9rvRQsX5N6r6iGssDMmf8BJMeBk9kRXZWjydU5"
-          }
-        }
-      },
-      "holders": null,
-      "holders_geckoterminal": {
-        "count": 4214,
-        "top10_incl_pools_pct": "0.6264",
-        "last_updated": "2026-12-21T21:40:33Z",
-        "fetched_at": "2026-12-21T21:41:49Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump/info",
-        "label": "includes pools; not a gate"
-      },
-      "sells_in_last_trades_page": 162,
-      "manual_holder_check_url": "https://solscan.io/token/G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump#holders",
+      "sells_in_last_trades_page": 140,
+      "manual_holder_check_url": "https://solscan.io/token/5KThh4Q5XXnMYNddYiw2YwZ6CsPY9Zppz1QYuTx4zVs1#holders",
       "verdict": "unverified",
       "reject_reasons": [],
       "missing_checks": [
@@ -108,48 +39,69 @@
       "caveat": "Past sells do not prove we can sell now. Costs/slippage not included here; run cost.py."
     },
     {
-      "pair": "USFF / SOL",
-      "token_address": "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump",
-      "pool_address": "Ag6jCfnHPGYvzSBxpcvMXv6ssLhfjikEk39yjpZL7pvP",
-      "source_url": "https://www.geckoterminal.com/solana/pools/Ag6jCfnHPGYvzSBxpcvMXv6ssLhfjikEk39yjpZL7pvP",
-      "checked_at": "2026-12-21T21:42:19Z",
+      "pair": "NOF / SOL",
+      "token_address": "E7Z99gVUEH5jwAhoA6LDFBJvh3k8TL3TbRmscfNF3SVP",
+      "pool_address": "BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF",
+      "source_url": "https://www.geckoterminal.com/solana/pools/BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF",
+      "checked_at": "2026-12-22T12:36:46Z",
       "rpc": "solana-rpc.publicnode.com",
       "mint": {
-        "program": "token2022",
+        "program": "spl_token",
         "mint_authority": null,
         "freeze_authority": null,
-        "supply_raw": 999998646993762,
+        "supply_raw": 1000000000000000,
         "decimals": 6,
-        "extensions": [
-          "metadataPointer",
-          "tokenMetadata"
-        ],
-        "extension_details": {
-          "metadataPointer": {
-            "authority": null,
-            "metadataAddress": "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump"
-          },
-          "tokenMetadata": {
-            "additionalMetadata": [],
-            "mint": "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump",
-            "name": "United States Federal Fund",
-            "symbol": "USFF",
-            "updateAuthority": null,
-            "uri": "https://pub-7f44ca74ee814c7e8b057d3c8cf44474.r2.dev/solana-metadata-clones/20261218161157-coin7828657656768355583/7pAmMYdksWjduaTxWJaQW7dF4WQ6AivKBDYG3Qmxpump/metadata.json"
-          }
-        }
+        "extensions": [],
+        "extension_details": {}
       },
       "holders": null,
       "holders_geckoterminal": {
-        "count": 4599,
-        "top10_incl_pools_pct": "0.8366",
-        "last_updated": "2026-12-21T21:41:48Z",
-        "fetched_at": "2026-12-21T21:42:19Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump/info",
+        "count": 1993,
+        "top10_incl_pools_pct": "96.0791",
+        "last_updated": "2026-12-22T12:34:43Z",
+        "fetched_at": "2026-12-22T12:36:46Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/E7Z99gVUEH5jwAhoA6LDFBJvh3k8TL3TbRmscfNF3SVP/info",
         "label": "includes pools; not a gate"
       },
-      "sells_in_last_trades_page": 161,
-      "manual_holder_check_url": "https://solscan.io/token/86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump#holders",
+      "sells_in_last_trades_page": 150,
+      "manual_holder_check_url": "https://solscan.io/token/E7Z99gVUEH5jwAhoA6LDFBJvh3k8TL3TbRmscfNF3SVP#holders",
+      "verdict": "unverified",
+      "reject_reasons": [],
+      "missing_checks": [
+        "holders"
+      ],
+      "check_errors": [
+        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 429 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32005,\"message\":\"Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://www.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
+      ],
+      "caveat": "Past sells do not prove we can sell now. Costs/slippage not included here; run cost.py."
+    },
+    {
+      "pair": "FIGHT / SOL",
+      "token_address": "7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB",
+      "pool_address": "46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf",
+      "source_url": "https://www.geckoterminal.com/solana/pools/46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf",
+      "checked_at": "2026-12-22T12:37:05Z",
+      "rpc": "solana-rpc.publicnode.com",
+      "mint": {
+        "program": "spl_token",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 1000000000000000,
+        "decimals": 6,
+        "extensions": [],
+        "extension_details": {}
+      },
+      "holders": null,
+      "holders_geckoterminal": {
+        "count": null,
+        "top10_incl_pools_pct": null,
+        "last_updated": "2026-12-22T12:35:39Z",
+        "fetched_at": "2026-12-22T12:37:05Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB/info",
+        "label": "includes pools; not a gate"
+      },
+      "sells_in_last_trades_page": 89,
+      "manual_holder_check_url": "https://solscan.io/token/7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB#holders",
       "verdict": "unverified",
       "reject_reasons": [],
       "missing_checks": [
