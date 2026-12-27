@@ -1,8 +1,11 @@
 {
-  "updated_at": "2026-12-26T18:05:06Z",
-  "errors": [],
+  "updated_at": "2026-12-27T11:48:50Z",
+  "errors": [
+    "HTTP 429",
+    "HTTP 429"
+  ],
   "summary": {
-    "tracked": 495,
+    "tracked": 498,
     "with_day_observation": 489,
     "dead_or_drained_by_day": 386,
     "day_median_ret_pct_alive": 0.0,
@@ -53659,6 +53662,36 @@
       "price0": 0.419265907341586,
       "liquidity0_usd": 261596,
       "cost_pct_est": 0.66,
+      "verdict_at_detection": "unverified",
+      "obs": []
+    },
+    "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu": {
+      "pair": "UGR / SOL",
+      "token_address": "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump",
+      "detected_at": "2026-12-27T11:46:58Z",
+      "price0": 0.6855068698620398,
+      "liquidity0_usd": 619055,
+      "cost_pct_est": 0.65,
+      "verdict_at_detection": "unverified",
+      "obs": []
+    },
+    "CtDCY5k4VmKyWVXxdtVFDg3RhAwHdBWXxKMDHLZBAVPW": {
+      "pair": "OLANO / SOL",
+      "token_address": "CjohyV7pKMHM7pPXFLACDG4tp1TivPfencnVt3a2GdHJ",
+      "detected_at": "2026-12-27T11:46:58Z",
+      "price0": 3.2408226217188694e-06,
+      "liquidity0_usd": 111823,
+      "cost_pct_est": 0.68,
+      "verdict_at_detection": "unverified",
+      "obs": []
+    },
+    "EkGm42g1ArzsTFAH5TCsg6tNf4QeJbJfyceozHDFxxHn": {
+      "pair": "Hedwig / SOL",
+      "token_address": "NCtiyBexAEc3UiuzjLVFUBELc9cZo4U3bGct42wgxuJ",
+      "detected_at": "2026-12-27T11:46:58Z",
+      "price0": 5.830764372771335e-05,
+      "liquidity0_usd": 100137,
+      "cost_pct_est": 0.68,
       "verdict_at_detection": "unverified",
       "obs": []
     }
