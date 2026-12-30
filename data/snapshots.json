@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T22:45:02Z",
+  "updated_at": "2026-12-30T12:46:09Z",
   "errors": [],
   "summary": {
-    "tracked": 513,
-    "with_day_observation": 507,
-    "dead_or_drained_by_day": 403,
+    "tracked": 516,
+    "with_day_observation": 513,
+    "dead_or_drained_by_day": 407,
     "day_median_ret_pct_alive": 0.0,
     "day_median_ret_pct_all_dead_as_minus100": -100.0,
     "day_share_above_target_plus_cost_pct": 6,
@@ -53386,6 +53386,14 @@
           "ret_pct": -63.8,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 161.2,
+          "missing": false,
+          "ret_pct": -63.8,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -53481,6 +53489,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 147.2,
+          "missing": false,
+          "ret_pct": 7898.8,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 161.2,
           "missing": false,
           "ret_pct": 7898.8,
           "liquidity_usd": 0,
@@ -53584,6 +53600,14 @@
           "ret_pct": 3952.6,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 161.2,
+          "missing": false,
+          "ret_pct": 3952.6,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -53671,6 +53695,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 130.4,
+          "missing": false,
+          "ret_pct": 1.0,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 144.4,
           "missing": false,
           "ret_pct": 1.0,
           "liquidity_usd": 0,
@@ -53766,6 +53798,14 @@
           "ret_pct": -0.8,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 144.4,
+          "missing": false,
+          "ret_pct": -0.8,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -53857,6 +53897,14 @@
           "ret_pct": -81.0,
           "liquidity_usd": 1,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 144.4,
+          "missing": false,
+          "ret_pct": -81.0,
+          "liquidity_usd": 1,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -53936,6 +53984,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 123.2,
+          "missing": false,
+          "ret_pct": -40.4,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 137.2,
           "missing": false,
           "ret_pct": -40.4,
           "liquidity_usd": 0,
@@ -54023,6 +54079,14 @@
           "ret_pct": 0.1,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 137.2,
+          "missing": false,
+          "ret_pct": 0.1,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54106,6 +54170,14 @@
           "ret_pct": 63937.0,
           "liquidity_usd": 64,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 137.2,
+          "missing": false,
+          "ret_pct": 63937.0,
+          "liquidity_usd": 64,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54177,6 +54249,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 106.7,
+          "missing": false,
+          "ret_pct": 1.9,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 120.7,
           "missing": false,
           "ret_pct": 1.9,
           "liquidity_usd": 0,
@@ -54256,6 +54336,14 @@
           "ret_pct": 8124.0,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 120.7,
+          "missing": false,
+          "ret_pct": 8124.0,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54331,6 +54419,14 @@
           "ret_pct": -45.4,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 120.7,
+          "missing": false,
+          "ret_pct": -45.4,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54394,6 +54490,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 99.4,
+          "missing": false,
+          "ret_pct": 8.5,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 113.4,
           "missing": false,
           "ret_pct": 8.5,
           "liquidity_usd": 0,
@@ -54465,6 +54569,14 @@
           "ret_pct": 22.8,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 113.4,
+          "missing": false,
+          "ret_pct": 22.8,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54532,6 +54644,14 @@
           "ret_pct": -74.7,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 113.4,
+          "missing": false,
+          "ret_pct": -74.7,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54587,6 +54707,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 83.1,
+          "missing": false,
+          "ret_pct": -99.1,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 97.2,
           "missing": false,
           "ret_pct": -99.1,
           "liquidity_usd": 0,
@@ -54650,6 +54778,14 @@
           "ret_pct": -4.5,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 97.2,
+          "missing": false,
+          "ret_pct": -4.5,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54709,6 +54845,14 @@
           "ret_pct": 4.9,
           "liquidity_usd": 291819,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 97.2,
+          "missing": false,
+          "ret_pct": 4.9,
+          "liquidity_usd": 291819,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54756,6 +54900,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 76.7,
+          "missing": false,
+          "ret_pct": -3.1,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 90.7,
           "missing": false,
           "ret_pct": -3.1,
           "liquidity_usd": 0,
@@ -54811,6 +54963,14 @@
           "ret_pct": 6799.7,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 90.7,
+          "missing": false,
+          "ret_pct": 6799.7,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54858,6 +55018,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 76.7,
+          "missing": false,
+          "ret_pct": 0.4,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 90.7,
           "missing": false,
           "ret_pct": 0.4,
           "liquidity_usd": 0,
@@ -54913,6 +55081,14 @@
           "ret_pct": 0.6,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 73.0,
+          "missing": false,
+          "ret_pct": 0.6,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -54960,6 +55136,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 59.0,
+          "missing": false,
+          "ret_pct": 2.6,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 73.0,
           "missing": false,
           "ret_pct": 2.6,
           "liquidity_usd": 0,
@@ -55015,6 +55199,14 @@
           "ret_pct": 92.9,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 73.0,
+          "missing": false,
+          "ret_pct": 92.9,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55054,6 +55246,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 52.2,
+          "missing": false,
+          "ret_pct": 6433.5,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 66.3,
           "missing": false,
           "ret_pct": 6433.5,
           "liquidity_usd": 0,
@@ -55101,6 +55301,14 @@
           "ret_pct": 5.6,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 66.3,
+          "missing": false,
+          "ret_pct": 5.6,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55144,6 +55352,14 @@
           "ret_pct": 49.0,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 66.3,
+          "missing": false,
+          "ret_pct": 49.8,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55175,6 +55391,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 32.7,
+          "missing": false,
+          "ret_pct": 7381.1,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 46.7,
           "missing": false,
           "ret_pct": 7381.1,
           "liquidity_usd": 0,
@@ -55214,6 +55438,14 @@
           "ret_pct": -10.5,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 46.7,
+          "missing": false,
+          "ret_pct": -10.5,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55249,6 +55481,14 @@
           "ret_pct": 7479.0,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 46.7,
+          "missing": false,
+          "ret_pct": 7479.0,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55272,6 +55512,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 21.8,
+          "missing": false,
+          "ret_pct": 0.0,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 35.8,
           "missing": false,
           "ret_pct": 0.0,
           "liquidity_usd": 0,
@@ -55303,6 +55551,14 @@
           "ret_pct": -93.7,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 35.8,
+          "missing": false,
+          "ret_pct": -93.7,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55330,6 +55586,14 @@
           "ret_pct": 1.2,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 35.8,
+          "missing": false,
+          "ret_pct": 1.2,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55345,6 +55609,14 @@
         {
           "at": "2026-12-29T22:45:02Z",
           "h": 9.3,
+          "missing": false,
+          "ret_pct": 6629.5,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 23.3,
           "missing": false,
           "ret_pct": 6629.5,
           "liquidity_usd": 0,
@@ -55368,6 +55640,14 @@
           "ret_pct": 0.0,
           "liquidity_usd": 1194851,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 23.3,
+          "missing": false,
+          "ret_pct": 0.0,
+          "liquidity_usd": 1210081,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55387,6 +55667,14 @@
           "ret_pct": -7.0,
           "liquidity_usd": 0,
           "volume_h1_usd": 0
+        },
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 23.3,
+          "missing": false,
+          "ret_pct": -7.0,
+          "liquidity_usd": 0,
+          "volume_h1_usd": 0
         }
       ]
     },
@@ -55398,7 +55686,16 @@
       "liquidity0_usd": 199005,
       "cost_pct_est": 0.66,
       "verdict_at_detection": "unverified",
-      "obs": []
+      "obs": [
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 14.0,
+          "missing": false,
+          "ret_pct": -29.0,
+          "liquidity_usd": 2,
+          "volume_h1_usd": 0
+        }
+      ]
     },
     "7hGxjx98f8JfTsDXdEPxWgJBSHbYvwYmRmEjhCvaxmoT": {
       "pair": "QZEC / SOL",
@@ -55408,7 +55705,16 @@
       "liquidity0_usd": 67777,
       "cost_pct_est": 0.7,
       "verdict_at_detection": "unverified",
-      "obs": []
+      "obs": [
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 14.0,
+          "missing": false,
+          "ret_pct": -99.9,
+          "liquidity_usd": 1351,
+          "volume_h1_usd": 0
+        }
+      ]
     },
     "Ejh263NqY86YG2k3fph2bom28WNhZPqR2fvWvrFWTynb": {
       "pair": "BRIAN / 2027",
@@ -55417,6 +55723,45 @@
       "price0": 0.00017362591049440131,
       "liquidity0_usd": 27693,
       "cost_pct_est": 0.78,
+      "verdict_at_detection": "unverified",
+      "obs": [
+        {
+          "at": "2026-12-30T12:46:09Z",
+          "h": 14.0,
+          "missing": false,
+          "ret_pct": -86.6,
+          "liquidity_usd": 7684,
+          "volume_h1_usd": 2274
+        }
+      ]
+    },
+    "G8fNZEM1b24zFkKnmnieEoxWVxARqh6GM6FEabf6Feud": {
+      "pair": "US.CUBA / SOL",
+      "token_address": "5gxrbMLcjC5F2uTCCfh9Z6sXPQjn4JbVBeTW6RN6fPTD",
+      "detected_at": "2026-12-30T12:44:54Z",
+      "price0": 9.3090249136884e-05,
+      "liquidity0_usd": 157147,
+      "cost_pct_est": 0.67,
+      "verdict_at_detection": "unverified",
+      "obs": []
+    },
+    "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8": {
+      "pair": "AINN / SOL",
+      "token_address": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+      "detected_at": "2026-12-30T12:44:54Z",
+      "price0": 0.001102212050693324,
+      "liquidity0_usd": 77062,
+      "cost_pct_est": 0.69,
+      "verdict_at_detection": "unverified",
+      "obs": []
+    },
+    "5Kmk7vUrYUxrysz3PDttF8Xu7QLf1LRCb2hjgqGnRyNk": {
+      "pair": "DOF / SOL",
+      "token_address": "GmhML3XbL29QJ35HDx4RbZNqChq4vpz9wpNmHAepump",
+      "detected_at": "2026-12-30T12:44:54Z",
+      "price0": 0.3155425216663037,
+      "liquidity0_usd": 256049,
+      "cost_pct_est": 0.66,
       "verdict_at_detection": "unverified",
       "obs": []
     }
