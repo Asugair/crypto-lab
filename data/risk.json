@@ -1,33 +1,102 @@
 {
-  "checked_at": "2027-01-01T13:35:01Z",
+  "checked_at": "2027-01-01T22:44:02Z",
   "reviews": [
     {
-      "pair": "Mango / SOL",
-      "token_address": "3ZwcgPZqRaW9pph3DFDU2U4qbZhqNdPwnFDRFNPHSchU",
-      "pool_address": "3MpKRNmDaN7esfCzcLuuAWeVWjXiQ16EHYjWzxGtwovQ",
-      "source_url": "https://www.geckoterminal.com/solana/pools/3MpKRNmDaN7esfCzcLuuAWeVWjXiQ16EHYjWzxGtwovQ",
-      "checked_at": "2027-01-01T13:34:23Z",
+      "pair": "P27 / SOL",
+      "token_address": "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump",
+      "pool_address": "7UkxYgis7Na3DCcSm8EgkUubMWbVTX41aDw9WD9nsfs7",
+      "source_url": "https://www.geckoterminal.com/solana/pools/7UkxYgis7Na3DCcSm8EgkUubMWbVTX41aDw9WD9nsfs7",
+      "checked_at": "2027-01-01T22:43:14Z",
       "rpc": "solana-rpc.publicnode.com",
       "mint": {
-        "program": "spl_token",
+        "program": "token2022",
         "mint_authority": null,
         "freeze_authority": null,
-        "supply_raw": 1000000000000000,
+        "supply_raw": 999998586889378,
         "decimals": 6,
-        "extensions": [],
-        "extension_details": {}
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ],
+        "extension_details": {
+          "metadataPointer": {
+            "authority": null,
+            "metadataAddress": "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump"
+          },
+          "tokenMetadata": {
+            "additionalMetadata": [],
+            "mint": "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump",
+            "name": "P27",
+            "symbol": "P27",
+            "updateAuthority": null,
+            "uri": "https://ipfs.io/ipfs/QmUnSZE1xJ24sG9bqkWEnW9YK8AkiAhfitauCUaFhftxGn"
+          }
+        }
       },
       "holders": null,
       "holders_geckoterminal": {
-        "count": 2008,
-        "top10_incl_pools_pct": "88.1817",
-        "last_updated": "2027-01-01T13:32:39Z",
-        "fetched_at": "2027-01-01T13:34:23Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/3ZwcgPZqRaW9pph3DFDU2U4qbZhqNdPwnFDRFNPHSchU/info",
+        "count": 4705,
+        "top10_incl_pools_pct": "2.7206",
+        "last_updated": "2027-01-01T22:40:27Z",
+        "fetched_at": "2027-01-01T22:43:14Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump/info",
         "label": "includes pools; not a gate"
       },
-      "sells_in_last_trades_page": 115,
-      "manual_holder_check_url": "https://solscan.io/token/3ZwcgPZqRaW9pph3DFDU2U4qbZhqNdPwnFDRFNPHSchU#holders",
+      "sells_in_last_trades_page": 153,
+      "manual_holder_check_url": "https://solscan.io/token/rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump#holders",
+      "verdict": "unverified",
+      "reject_reasons": [],
+      "missing_checks": [
+        "holders"
+      ],
+      "check_errors": [
+        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 403 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32602,\"message\":\"Indexed requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
+      ],
+      "caveat": "Past sells do not prove we can sell now. Costs/slippage not included here; run cost.py."
+    },
+    {
+      "pair": "LM / SOL",
+      "token_address": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+      "pool_address": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+      "source_url": "https://www.geckoterminal.com/solana/pools/C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+      "checked_at": "2027-01-01T22:43:42Z",
+      "rpc": "solana-rpc.publicnode.com",
+      "mint": {
+        "program": "token2022",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply_raw": 972164108944094,
+        "decimals": 6,
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ],
+        "extension_details": {
+          "metadataPointer": {
+            "authority": null,
+            "metadataAddress": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump"
+          },
+          "tokenMetadata": {
+            "additionalMetadata": [],
+            "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+            "name": "Large Meme",
+            "symbol": "LM",
+            "updateAuthority": null,
+            "uri": "https://meta.uxento.io/data/7f052f66-dcbe-4256-92b2-8c0c663057fd"
+          }
+        }
+      },
+      "holders": null,
+      "holders_geckoterminal": {
+        "count": 189124,
+        "top10_incl_pools_pct": "20.4654",
+        "last_updated": "2027-01-01T22:41:54Z",
+        "fetched_at": "2027-01-01T22:43:42Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump/info",
+        "label": "includes pools; not a gate"
+      },
+      "sells_in_last_trades_page": 151,
+      "manual_holder_check_url": "https://solscan.io/token/H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump#holders",
       "verdict": "unverified",
       "reject_reasons": [],
       "missing_checks": [
@@ -39,17 +108,17 @@
       "caveat": "Past sells do not prove we can sell now. Costs/slippage not included here; run cost.py."
     },
     {
-      "pair": "FARTYBIRD / SOL",
-      "token_address": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
-      "pool_address": "E1ppz2gQW7iy2BSuanEnvmFPuE4GkVH1VmqFkRmRBqLQ",
-      "source_url": "https://www.geckoterminal.com/solana/pools/E1ppz2gQW7iy2BSuanEnvmFPuE4GkVH1VmqFkRmRBqLQ",
-      "checked_at": "2027-01-01T13:34:42Z",
+      "pair": "Hemmy / SOL",
+      "token_address": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump",
+      "pool_address": "5Q9CCdi6vFGcH8mLobUCYDhA1QpVmLe3FykXKD3jCoHC",
+      "source_url": "https://www.geckoterminal.com/solana/pools/5Q9CCdi6vFGcH8mLobUCYDhA1QpVmLe3FykXKD3jCoHC",
+      "checked_at": "2027-01-01T22:44:02Z",
       "rpc": "solana-rpc.publicnode.com",
       "mint": {
         "program": "token2022",
         "mint_authority": null,
         "freeze_authority": null,
-        "supply_raw": 958608779668291,
+        "supply_raw": 975305801366202,
         "decimals": 6,
         "extensions": [
           "metadataPointer",
@@ -58,82 +127,29 @@
         "extension_details": {
           "metadataPointer": {
             "authority": null,
-            "metadataAddress": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump"
+            "metadataAddress": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump"
           },
           "tokenMetadata": {
             "additionalMetadata": [],
-            "mint": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
-            "name": "farty bird",
-            "symbol": "FARTYBIRD",
+            "mint": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump",
+            "name": "Hemmy",
+            "symbol": "Hemmy",
             "updateAuthority": null,
-            "uri": "https://ipfs.io/ipfs/QmZ4nimQZPpZAqig9Nt1vuapd7JNQJPMPwAC3zP6rUw5QA"
+            "uri": "https://j7m.io/metadata/7e517af0f59d49fd.json"
           }
         }
       },
       "holders": null,
       "holders_geckoterminal": {
-        "count": 1136,
-        "top10_incl_pools_pct": "10.8267",
-        "last_updated": "2027-01-01T13:33:59Z",
-        "fetched_at": "2027-01-01T13:34:42Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump/info",
+        "count": 1917,
+        "top10_incl_pools_pct": "36.0904",
+        "last_updated": "2027-01-01T22:41:34Z",
+        "fetched_at": "2027-01-01T22:44:02Z",
+        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump/info",
         "label": "includes pools; not a gate"
       },
-      "sells_in_last_trades_page": 145,
-      "manual_holder_check_url": "https://solscan.io/token/Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump#holders",
-      "verdict": "unverified",
-      "reject_reasons": [],
-      "missing_checks": [
-        "holders"
-      ],
-      "check_errors": [
-        "getTokenLargestAccounts: solana-rpc.publicnode.com: HTTP 429 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32005,\"message\":\"Rate limit exceeded. To obtain higher limits, please request a personal token or a dedicated node: https://crypto.allnodes.com/publicnode\"},\"id\":1} | api.mainnet-beta.solana.com: HTTP 429  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 }"
-      ],
-      "caveat": "Past sells do not prove we can sell now. Costs/slippage not included here; run cost.py."
-    },
-    {
-      "pair": "Opium / SOL",
-      "token_address": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
-      "pool_address": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
-      "source_url": "https://www.geckoterminal.com/solana/pools/EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
-      "checked_at": "2027-01-01T13:35:01Z",
-      "rpc": "solana-rpc.publicnode.com",
-      "mint": {
-        "program": "token2022",
-        "mint_authority": null,
-        "freeze_authority": null,
-        "supply_raw": 983291409014396,
-        "decimals": 6,
-        "extensions": [
-          "metadataPointer",
-          "tokenMetadata"
-        ],
-        "extension_details": {
-          "metadataPointer": {
-            "authority": null,
-            "metadataAddress": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump"
-          },
-          "tokenMetadata": {
-            "additionalMetadata": [],
-            "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
-            "name": "Opiumbird",
-            "symbol": "Opium",
-            "updateAuthority": null,
-            "uri": "https://ipfs.io/ipfs/bafkreibdgoipvtsu3s577obhellkgyeek2vd7piom5zwgcezumurb32vly"
-          }
-        }
-      },
-      "holders": null,
-      "holders_geckoterminal": {
-        "count": 1881,
-        "top10_incl_pools_pct": "26.6145",
-        "last_updated": "2027-01-01T13:33:59Z",
-        "fetched_at": "2027-01-01T13:35:01Z",
-        "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump/info",
-        "label": "includes pools; not a gate"
-      },
-      "sells_in_last_trades_page": 170,
-      "manual_holder_check_url": "https://solscan.io/token/AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump#holders",
+      "sells_in_last_trades_page": 177,
+      "manual_holder_check_url": "https://solscan.io/token/6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump#holders",
       "verdict": "unverified",
       "reject_reasons": [],
       "missing_checks": [
